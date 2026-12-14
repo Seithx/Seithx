@@ -103,10 +103,10 @@ I build production-ready systems that replace manual workflows with AI-powered a
 ## Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-- [Hardening my home server: Windows keychain, Gemini fallbacks, and glibc traps](https://seithx.github.io/2026/12/08/hardening-my-home-server-windows-keychain-gemini-fallbacks-and-glibc-traps.html)
 - [Hardening my home server so it stops waking me up](https://seithx.github.io/2026/12/08/hardening-my-home-server-so-it-stops-waking-me-up.html)
-- [GPU sleep hacks, transcript guardrails, and benchmark traps](https://seithx.github.io/2026/12/04/gpu-sleep-hacks-transcript-guardrails-and-benchmark-traps.html)
+- [Hardening my home server: Windows keychain, Gemini fallbacks, and glibc traps](https://seithx.github.io/2026/12/08/hardening-my-home-server-windows-keychain-gemini-fallbacks-and-glibc-traps.html)
 - [Catching silent failures with dead-man switches and Healthchecks.io](https://seithx.github.io/2026/12/04/catching-silent-failures-with-dead-man-switches-and-healthchecks-io.html)
+- [GPU sleep hacks, transcript guardrails, and benchmark traps](https://seithx.github.io/2026/12/04/gpu-sleep-hacks-transcript-guardrails-and-benchmark-traps.html)
 - [From WhatsApp to Telegram: Proxying, privacy, and pushing the limits](https://seithx.github.io/2026/07/28/from-whatsapp-to-telegram-proxying-privacy-and-pushing-the-limits.html)
 <!-- BLOG-POST-LIST:END -->
 
