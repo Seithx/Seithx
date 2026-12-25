@@ -103,11 +103,11 @@ I build production-ready systems that replace manual workflows with AI-powered a
 ## Recent Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Boring SEO polish and store page sync](https://seithx.github.io/2026/12/25/boring-seo-polish-and-store-page-sync.html)
 - [Taming alert noise and speeding up Docker builds](https://seithx.github.io/2026/12/22/taming-alert-noise-and-speeding-up-docker-builds.html)
 - [Ditching plaintext .env files for Windows Credential Manager](https://seithx.github.io/2026/12/18/ditching-plaintext-env-files-for-windows-credential-manager.html)
 - [Fighting WSL race conditions and alert fatigue](https://seithx.github.io/2026/12/17/fighting-wsl-race-conditions-and-alert-fatigue.html)
 - [Hardening my home server so it stops waking me up](https://seithx.github.io/2026/12/08/hardening-my-home-server-so-it-stops-waking-me-up.html)
-- [Hardening my home server: Windows keychain, Gemini fallbacks, and glibc traps](https://seithx.github.io/2026/12/08/hardening-my-home-server-windows-keychain-gemini-fallbacks-and-glibc-traps.html)
 <!-- BLOG-POST-LIST:END -->
 
 [Read more on my blog...](https://seithx.github.io)
